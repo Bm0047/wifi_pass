@@ -1,0 +1,22 @@
+# Python related
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Logs and databases
+*.log
+
+# Environment variables
+.env
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# IDEs and editors
+.vscode/
+.idea/
+
+# Temporary files
+*.tmp
+*.temp
